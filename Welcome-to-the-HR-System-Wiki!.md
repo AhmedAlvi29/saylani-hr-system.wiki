@@ -1,4 +1,4 @@
-# Welcome to the Saylani HR System Wiki!
+# Welcome to the HR System Wiki!
 
 Welcome to the official wiki for **Saylani HR System** — a web-based application designed to streamline and simplify human resource management processes.
 
@@ -33,4 +33,4 @@ Explore the documentation to understand the project, set up your development env
 
 ---
 
-*Saylani HR System — Building better HR workflows through technology.*
+*HR System — Building better HR workflows through technology.*
